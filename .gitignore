@@ -1,0 +1,11 @@
+/vendor/
+/node_modules/
+/.env
+/storage/framework/sessions/*
+/storage/framework/cache/data/*
+/storage/framework/views/*
+/storage/logs/*
+/storage/app/uploads/*
+/public/uploads/*
+/bootstrap/cache/*
+!.gitkeep
